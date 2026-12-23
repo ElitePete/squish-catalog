@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#171121">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Shared collection · Squish Catalog</title>
+  <link rel="stylesheet" href="share.css">
+  <script src="share.js" defer></script>
+</head>
+<body>
+  <header class="brand">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>Squish Catalog</span>
+  </header>
+  <main>
+    <section class="collection-heading" aria-labelledby="collection-name">
+      <h1 id="collection-name">Shared collection</h1>
+      <p id="item-count" hidden></p>
+    </section>
+    <p class="notice" id="notice" role="status">Opening collection…</p>
+    <noscript><p class="notice">Enable JavaScript to open this collection link.</p></noscript>
+    <ul class="products" id="products" aria-label="Shared items"></ul>
+  </main>
+  <template id="product-card">
+    <li class="product">
+      <div class="photo">
+        <img alt="" loading="lazy" decoding="async" hidden>
+        <span class="photo-placeholder">Photo unavailable</span>
+      </div>
+      <div class="description">
+        <h2 class="product-name"></h2>
+        <p class="item-details"><span class="variant" hidden></span><span class="quantity"></span></p>
+        <dl class="prices">
+          <div><dt>MSRP</dt><dd class="msrp"></dd></div>
+          <div><dt>Market estimate</dt><dd class="market"></dd></div>
+        </dl>
+        <p class="market-note" hidden></p>
+        <details class="sources" hidden>
+          <summary>Sources</summary>
+          <ul></ul>
+        </details>
+      </div>
+    </li>
+  </template>
+</body>
+</html>

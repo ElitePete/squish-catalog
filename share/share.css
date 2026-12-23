@@ -1,0 +1,235 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #171121;
+  color: #f8eef9;
+  --muted: #cbbdd5;
+  --lime: #d8fa80;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(ellipse at 86% 0, #322144 0, transparent 33rem);
+}
+
+.brand,
+main {
+  width: min(73rem, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  padding-block: 1.35rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.brand-mark {
+  display: block;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 48% 52% 43% 57%;
+  background: linear-gradient(150deg, #f0ffa7, #b5de62);
+  box-shadow: inset 0 -.24rem .1rem #71963880, 0 .2rem .75rem #d8fa8033;
+  transform: rotate(-12deg);
+}
+
+main {
+  padding-bottom: 3rem;
+}
+
+.collection-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  margin-bottom: 1.25rem;
+  padding: clamp(1.2rem, 4vw, 2.75rem);
+  border: 1px solid #523c64;
+  border-radius: 1.65rem;
+  background: linear-gradient(115deg, #36254a 0, #281d38 72%);
+}
+
+h1, h2, p, dl, dd {
+  margin: 0;
+}
+
+h1 {
+  max-width: 100%;
+  font-family: ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif;
+  font-size: clamp(2rem, 7vw, 3.5rem);
+  font-weight: 850;
+  line-height: 1.06;
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+}
+
+.collection-heading p,
+.notice {
+  color: var(--muted);
+}
+
+.notice {
+  margin-bottom: 1.25rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #523c64;
+  border-radius: 1rem;
+  background: #271c37;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  align-items: start;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.product {
+  display: grid;
+  grid-template-columns: clamp(5rem, 20vw, 8.25rem) minmax(0, 1fr);
+  gap: 1rem;
+  height: 100%;
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid #473359;
+  border-radius: 1.2rem;
+  background: #271c37;
+}
+
+.photo {
+  display: grid;
+  align-self: start;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: .85rem;
+  background: #f8f4fa;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.photo-placeholder {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  padding: .36rem;
+  background: #38274b;
+  color: var(--muted);
+  font-size: .7rem;
+  text-align: center;
+}
+
+.product-name {
+  font-size: clamp(1rem, 3.8vw, 1.24rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.item-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .45rem;
+  align-items: center;
+  margin-block: .4rem;
+  color: var(--muted);
+  font-size: .84rem;
+  overflow-wrap: anywhere;
+}
+
+.quantity {
+  padding: .13rem .5rem;
+  border-radius: 1rem;
+  background: #3c2a51;
+  color: #f8eef9;
+  font-size: .75rem;
+  white-space: nowrap;
+}
+
+.prices {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+  row-gap: .4rem;
+  margin-block: .55rem .32rem;
+}
+
+.prices dt,
+.market-note {
+  color: var(--muted);
+  font-size: .75rem;
+}
+
+.prices dd {
+  margin-top: .15rem;
+  font-size: .92rem;
+  font-weight: 720;
+  font-variant-numeric: tabular-nums;
+}
+
+.market:not(.unpriced) {
+  color: var(--lime);
+}
+
+.unpriced {
+  color: var(--muted);
+}
+
+.sources {
+  margin-top: .38rem;
+  color: var(--muted);
+  font-size: .78rem;
+  overflow-wrap: anywhere;
+}
+
+.sources summary {
+  width: fit-content;
+  min-height: 1.55rem;
+  cursor: pointer;
+}
+
+.sources ul {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+a {
+  color: var(--lime);
+}
+
+:focus-visible {
+  outline: .15rem solid var(--lime);
+  outline-offset: .2rem;
+}
+
+@media (max-width: 390px) {
+  .brand,
+  main {
+    width: calc(100% - 1.5rem);
+  }
+
+  .product {
+    gap: .7rem;
+    padding: .8rem;
+  }
+}
